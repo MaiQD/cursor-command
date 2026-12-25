@@ -1,27 +1,6 @@
 # Setup
 
-## 1. Install the skill
-
-**Hermes**, straight from GitHub:
-
-```bash
-hermes skills tap add maiqd/agent-skills
-hermes skills install maiqd/agent-skills/project-hub
-```
-
-Or clone the repo and point Hermes at it in `~/.hermes/config.yaml`, so that `git pull` updates the skill:
-
-```yaml
-skills:
-  external_dirs:
-    - ~/code/agent-skills/skills   # wherever you cloned it
-```
-
-**Claude Code:** copy or symlink `skills/project-hub` into `~/.claude/skills/`.
-
-**GitHub Copilot:** copy or symlink it into `~/.copilot/skills/` or `~/.agents/skills/`.
-
-## 2. Connect Notion
+## 1. Connect Notion
 
 **Hermes:**
 
@@ -35,7 +14,7 @@ Sign in when the browser opens and pick the workspace that holds your projects. 
 
 Then try: `/project-hub where do my projects stand?`
 
-## 3. Create the hub (once per workspace)
+## 2. Create the hub (once per workspace)
 
 Agent steps. Do these only after the user agrees, and check what exists first.
 
